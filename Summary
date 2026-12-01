@@ -1,0 +1,37 @@
+=== IPL MATCH ANALYZER SUMMARY REPORT ===
+
+Dataset Rows: 1095, Columns: 20
+Seasons Covered: 2008 to 2024 (17 seasons)
+
+--- TOSS ANALYSIS ---
+Matches with a winner     : 1090
+Toss winner won the match : 554
+Toss winner lost the match: 536
+Toss winner win percentage: 50.83%
+
+--- TEAM PERFORMANCE ---
+Team                             Played   Won      Win%    
+Chennai Super Kings              237      138      58.23   
+Lucknow Super Giants             43       24       55.81   
+Mumbai Indians                   261      144      55.17   
+Gujarat Titans                   75       41       54.67   
+Kolkata Knight Riders            251      131      52.19   
+Rajasthan Royals                 219      112      51.14   
+Royal Challengers Bengaluru      252      123      48.81   
+Delhi Capitals                   250      115      46.00   
+Punjab Kings                     246      112      45.53   
+Sunrisers Hyderabad              257      117      45.53   
+Kochi Tuskers Kerala             14       6        42.86   
+Rising Pune Supergiant           75       27       36.00   
+
+--- TOP 10 PLAYER OF THE MATCH WINNERS ---
+1. AB de Villiers (25 awards)
+2. CH Gayle (22 awards)
+3. RG Sharma (19 awards)
+4. DA Warner (18 awards)
+5. V Kohli (18 awards)
+6. MS Dhoni (17 awards)
+7. SR Watson (16 awards)
+8. YK Pathan (16 awards)
+9. RA Jadeja (16 awards)
+10. SP Narine (15 awards)
